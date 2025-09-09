@@ -1,0 +1,110 @@
+{
+  "produtos_exemplo": [
+    {
+      "codigo": "7891000100103",
+      "nome": "Coca-Cola 2L",
+      "preco": 8.50,
+      "estoque": 50,
+      "categoria": "Bebidas",
+      "descricao": "Refrigerante Coca-Cola 2 litros"
+    },
+    {
+      "codigo": "7891000100110",
+      "nome": "Pão de Açúcar 500g",
+      "preco": 3.20,
+      "estoque": 30,
+      "categoria": "Padaria",
+      "descricao": "Pão de açúcar tradicional 500g"
+    },
+    {
+      "codigo": "7891000100127",
+      "nome": "Leite Integral 1L",
+      "preco": 4.80,
+      "estoque": 25,
+      "categoria": "Laticínios",
+      "descricao": "Leite integral UHT 1 litro"
+    },
+    {
+      "codigo": "7891000100134",
+      "nome": "Arroz Branco 5kg",
+      "preco": 22.90,
+      "estoque": 15,
+      "categoria": "Grãos",
+      "descricao": "Arroz branco tipo 1, pacote 5kg"
+    },
+    {
+      "codigo": "7891000100141",
+      "nome": "Feijão Preto 1kg",
+      "preco": 7.30,
+      "estoque": 20,
+      "categoria": "Grãos",
+      "descricao": "Feijão preto selecionado 1kg"
+    },
+    {
+      "codigo": "7891000100158",
+      "nome": "Açúcar Cristal 1kg",
+      "preco": 4.50,
+      "estoque": 40,
+      "categoria": "Grãos",
+      "descricao": "Açúcar cristal especial 1kg"
+    },
+    {
+      "codigo": "7891000100165",
+      "nome": "Óleo de Soja 900ml",
+      "preco": 6.80,
+      "estoque": 35,
+      "categoria": "Óleos",
+      "descricao": "Óleo de soja refinado 900ml"
+    },
+    {
+      "codigo": "7891000100172",
+      "nome": "Macarrão Espaguete 500g",
+      "preco": 3.90,
+      "estoque": 45,
+      "categoria": "Massas",
+      "descricao": "Macarrão espaguete sêmola 500g"
+    },
+    {
+      "codigo": "7891000100189",
+      "nome": "Sabão em Pó 1kg",
+      "preco": 12.50,
+      "estoque": 20,
+      "categoria": "Limpeza",
+      "descricao": "Sabão em pó concentrado 1kg"
+    },
+    {
+      "codigo": "7891000100196",
+      "nome": "Papel Higiênico 4 rolos",
+      "preco": 8.90,
+      "estoque": 30,
+      "categoria": "Higiene",
+      "descricao": "Papel higiênico dupla folha, pacote com 4 rolos"
+    }
+  ],
+  "categorias": [
+    "Bebidas",
+    "Padaria",
+    "Laticínios",
+    "Grãos",
+    "Óleos",
+    "Massas",
+    "Limpeza",
+    "Higiene",
+    "Carnes",
+    "Frutas",
+    "Verduras",
+    "Congelados",
+    "Doces",
+    "Biscoitos",
+    "Conservas",
+    "Outros"
+  ],
+  "formas_pagamento": [
+    "Dinheiro",
+    "Cartão de Débito",
+    "Cartão de Crédito",
+    "PIX",
+    "Vale Alimentação",
+    "Vale Refeição"
+  ]
+}

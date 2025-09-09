@@ -1,0 +1,48 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="256" height="256" rx="20" fill="#2c3e50"/>
+  
+  <!-- Cash Register Base -->
+  <rect x="40" y="120" width="176" height="100" rx="8" fill="#34495e"/>
+  
+  <!-- Screen -->
+  <rect x="60" y="80" width="136" height="60" rx="4" fill="#1a1a1a"/>
+  <rect x="65" y="85" width="126" height="50" rx="2" fill="#27ae60"/>
+  
+  <!-- Display Text -->
+  <text x="128" y="105" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="14" font-weight="bold">CAIXA</text>
+  <text x="128" y="125" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="12">R$ 0,00</text>
+  
+  <!-- Keyboard -->
+  <rect x="50" y="150" width="156" height="60" rx="4" fill="#95a5a6"/>
+  
+  <!-- Keys -->
+  <rect x="60" y="160" width="15" height="15" rx="2" fill="#ecf0f1"/>
+  <rect x="80" y="160" width="15" height="15" rx="2" fill="#ecf0f1"/>
+  <rect x="100" y="160" width="15" height="15" rx="2" fill="#ecf0f1"/>
+  <rect x="120" y="160" width="15" height="15" rx="2" fill="#ecf0f1"/>
+  <rect x="140" y="160" width="15" height="15" rx="2" fill="#ecf0f1"/>
+  <rect x="160" y="160" width="15" height="15" rx="2" fill="#ecf0f1"/>
+  <rect x="180" y="160" width="15" height="15" rx="2" fill="#ecf0f1"/>
+  
+  <rect x="60" y="185" width="15" height="15" rx="2" fill="#ecf0f1"/>
+  <rect x="80" y="185" width="15" height="15" rx="2" fill="#ecf0f1"/>
+  <rect x="100" y="185" width="15" height="15" rx="2" fill="#ecf0f1"/>
+  <rect x="120" y="185" width="35" height="15" rx="2" fill="#3498db"/>
+  <rect x="160" y="185" width="15" height="15" rx="2" fill="#ecf0f1"/>
+  <rect x="180" y="185" width="15" height="15" rx="2" fill="#ecf0f1"/>
+  
+  <!-- Shopping cart icon -->
+  <g transform="translate(200, 40)">
+    <circle cx="8" cy="32" r="3" fill="#e74c3c"/>
+    <circle cx="24" cy="32" r="3" fill="#e74c3c"/>
+    <path d="M2 2h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L26 8H8" 
+          stroke="#e74c3c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  
+  <!-- Dollar sign -->
+  <g transform="translate(30, 40)">
+    <circle cx="12" cy="12" r="10" fill="#f39c12"/>
+    <text x="12" y="17" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="14" font-weight="bold">$</text>
+  </g>
+</svg>
